@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Konsultasi - Brandon and Partner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>Brandon & Partner</h2>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="services.html" class="nav-link">Layanan</a></li>
+          <li><a href="about.html" class="nav-link">Tentang Kami</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimoni</a></li>
+          <li>
+            <a href="appointment.html" class="nav-link active">Konsultasi</a>
+          </li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Buat Janji Konsultasi</h1>
+        <p>
+          Hubungi kami untuk mendapatkan solusi hukum yang tepat untuk kebutuhan
+          Anda
+        </p>
+      </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="appointment-section">
+      <div class="container">
+        <div class="appointment-wrapper">
+          <div class="appointment-info">
+            <h2>Konsultasi Gratis</h2>
+            <p>
+              Kami menyediakan konsultasi awal gratis untuk memahami kebutuhan
+              hukum Anda. Tim ahli kami siap membantu memberikan solusi terbaik.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="contact-icon">📞</div>
+                <div class="contact-details">
+                  <h4>Telepon</h4>
+                  <p>(021) 1234-5678</p>
+                  <small>Senin - Jumat: 08:00 - 17:00</small>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-icon">📧</div>
+                <div class="contact-details">
+                  <h4>Email</h4>
+                  <p>info@brandonpartner.co.id</p>
+                  <small>Respon dalam 24 jam</small>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-icon">📍</div>
+                <div class="contact-details">
+                  <h4>Alamat</h4>
+                  <p>Jl. Sudirman No. 123<br />Jakarta Pusat 10220</p>
+                  <small>Kunjungi kantor kami</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="appointment-form">
+            <form id="appointmentForm">
+              <div class="form-group">
+                <label for="name">Nama Lengkap *</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Nomor Telepon *</label>
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Jenis Layanan *</label>
+                <select id="service" name="service" required>
+                  <option value="">Pilih layanan yang dibutuhkan</option>
+                  <option value="pendirian-perusahaan">
+                    Akta Pendirian Perusahaan
+                  </option>
+                  <option value="jual-beli-properti">
+                    Akta Jual Beli Properti
+                  </option>
+                  <option value="surat-wasiat">Surat Wasiat & Hibah</option>
+                  <option value="legalisasi">Legalisasi & Waarmerking</option>
+                  <option value="kontrak">Kontrak & Perjanjian</option>
+                  <option value="konsultasi">Konsultasi Hukum</option>
+                  <option value="lainnya">Lainnya</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Tanggal Konsultasi *</label>
+                  <input type="date" id="date" name="date" required />
+                </div>
+                <div class="form-group">
+                  <label for="time">Waktu Konsultasi *</label>
+                  <select id="time" name="time" required>
+                    <option value="">Pilih waktu</option>
+                    <option value="09:00">09:00 WIB</option>
+                    <option value="10:00">10:00 WIB</option>
+                    <option value="11:00">11:00 WIB</option>
+                    <option value="13:00">13:00 WIB</option>
+                    <option value="14:00">14:00 WIB</option>
+                    <option value="15:00">15:00 WIB</option>
+                    <option value="16:00">16:00 WIB</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="consultation-type">Jenis Konsultasi *</label>
+                <div class="radio-group">
+                  <label class="radio-option">
+                    <input
+                      type="radio"
+                      name="consultation-type"
+                      value="office"
+                      required
+                    />
+                    <span class="radio-custom"></span>
+                    Datang ke Kantor
+                  </label>
+                  <label class="radio-option">
+                    <input
+                      type="radio"
+                      name="consultation-type"
+                      value="online"
+                      required
+                    />
+                    <span class="radio-custom"></span>
+                    Konsultasi Online
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Deskripsi Kebutuhan</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Jelaskan secara singkat kebutuhan hukum Anda..."
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-option">
+                  <input type="checkbox" name="privacy" required />
+                  <span class="checkbox-custom"></span>
+                  Saya setuju dengan
+                  <a href="#" class="link">kebijakan privasi</a> dan
+                  <a href="#" class="link">syarat & ketentuan</a>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Kirim Permintaan Konsultasi
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <h2>Pertanyaan yang Sering Diajukan</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h4>Apakah konsultasi awal benar-benar gratis?</h4>
+            <p>
+              Ya, kami menyediakan konsultasi awal gratis selama 30 menit untuk
+              memahami kebutuhan Anda dan memberikan gambaran solusi yang tepat.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Berapa lama proses pembuatan akta?</h4>
+            <p>
+              Waktu pembuatan akta bervariasi tergantung jenis dokumen. Umumnya
+              3-7 hari kerja untuk akta standar, dan 7-14 hari untuk dokumen
+              yang lebih kompleks.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Apakah bisa konsultasi secara online?</h4>
+            <p>
+              Tentu saja. Kami menyediakan layanan konsultasi online melalui
+              video call untuk kemudahan klien yang tidak bisa datang ke kantor.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Dokumen apa saja yang perlu disiapkan?</h4>
+            <p>
+              Dokumen yang diperlukan berbeda untuk setiap layanan. Tim kami
+              akan memberikan daftar lengkap dokumen yang dibutuhkan saat
+              konsultasi awal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Brandon & Partner</h3>
+            <p>
+              Kantor notaris terpercaya dengan komitmen memberikan layanan hukum
+              berkualitas tinggi.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Layanan</h4>
+            <ul>
+              <li><a href="services.html">Akta Pendirian</a></li>
+              <li><a href="services.html">Jual Beli Properti</a></li>
+              <li><a href="services.html">Surat Wasiat</a></li>
+              <li><a href="services.html">Legalisasi</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Kontak</h4>
+            <ul>
+              <li>Jl. Sudirman No. 123, Jakarta</li>
+              <li>Telepon: (021) 1234-5678</li>
+              <li>Email: info@brandonpartner.co.id</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Brandon & Partner. Semua hak dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
